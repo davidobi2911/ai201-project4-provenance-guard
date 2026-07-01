@@ -1,0 +1,4 @@
+.env
+audit_log.jsonl
+__pycache__/
+.DS_Store
